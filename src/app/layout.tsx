@@ -23,7 +23,7 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <body className={`${raleway.className} bg-black`}>
+      <body className={`${raleway.className} bg-black`} suppressHydrationWarning>
         {/* Navbar - conditionally rendered based on route */}
         {!hideNavbar && (
           <div className="fixed top-0 left-0 w-full px-[322px] pt-[36px] z-50 flex items-center">

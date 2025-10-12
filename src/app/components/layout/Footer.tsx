@@ -14,7 +14,13 @@ export default function Footer() {
         }}
       />
       
-      <div className="px-[322px] py-[80px]">
+      <div 
+        className="origin-top"
+        style={{
+          padding: '80px 322px',
+          transform: 'scale(min(1, calc(100vw / 1920)))',
+        }}
+      >
         <div className="grid grid-cols-3 gap-[120px]">
           {/* Column 1: Logo and description */}
           <div className="flex flex-col gap-[24px]">

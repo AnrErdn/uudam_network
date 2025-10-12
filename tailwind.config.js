@@ -5,6 +5,9 @@ module.exports = {
     "./components/**/*.{js,ts,jsx,tsx}", // all components
   ],
   theme: {
+    screens: {
+      'lg': '980px',
+    },
     extend: {
       fontFamily: {
         sans: ['Raleway', 'sans-serif'], // default font for Tailwind

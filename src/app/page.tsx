@@ -133,7 +133,7 @@ export default function LandingPage() {
     }, []);
 
     return (
-        <div className="relative">
+        <div className="relative text-white">
           <style jsx global>{`
             .scroll-animate {
               opacity: 0;

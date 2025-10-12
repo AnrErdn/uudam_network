@@ -11,7 +11,7 @@ interface AboutCardProps {
 export default function AboutCard({ icon, title, description }: AboutCardProps) {
     return (
         <div 
-            className="h-[290px] border-[1px] border-[#D8D8D8]/20 flex flex-col p-[40px] gap-[24px] rounded-[24px] transition-all duration-500 hover:border-[#78CDD7]/40 hover:shadow-xl hover:shadow-[#78CDD7]/10"
+            className="h-[290px] border-[1px] border-[#D8D8D8]/20 text-white flex flex-col p-[40px] gap-[24px] rounded-[24px] transition-all duration-500 hover:border-[#78CDD7]/40 hover:shadow-xl hover:shadow-[#78CDD7]/10"
             style={{
                 transform: 'perspective(1000px) rotateX(0deg) rotateY(0deg)',
                 transition: 'all 0.5s cubic-bezier(0.23, 1, 0.32, 1)'
