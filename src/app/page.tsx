@@ -184,77 +184,81 @@ export default function LandingPage() {
             }
           `}</style>
 
-          {/* Home section */}
-          <section id="home" className='relative h-[900px] overflow-hidden'>
-                <div className="absolute top-0 left-0 w-full h-full z-0">
-                  <SpaceStars />
-                </div>
+{/* Home section */}
+<section id="home" className='relative h-[900px] max-sm:h-[600px] overflow-hidden'>
+    <div className="absolute top-0 left-0 w-full h-full z-0">
+        <SpaceStars />
+    </div>
+    
+    <div className="flex items-center flex-col pt-[180px] max-sm:pt-[100px] gap-[30px] max-sm:gap-[20px] relative z-20 px-[20px] max-sm:px-[20px]">
+        <h1 className="text-white font-[600] text-[52px] max-sm:text-[28px] text-center leading-tight">
+            ТАНЫ ОРЧНЫ АЮУЛГҮЙ <br/> БАЙДЛЫН ЦОГЦ
+            <span className="text-[#78CDD7] font-[600] text-[52px] max-sm:text-[28px] pl-[12px] max-sm:pl-[8px]">ШИЙДЭЛ.</span>
+        </h1>
+        <p
+            key={currentTextIndex}
+            className="text-white text-[16px] max-sm:text-[13px] text-center max-w-[800px] max-sm:max-w-[90%] leading-relaxed text-fade-transition"
+        >
+            {rotatingTexts[currentTextIndex]}
+        </p>
+        <div className="max-sm:scale-75">
+            <LineEffect/>
+        </div>
+    </div>
+   
+    <div className='absolute bottom-0 left-0 w-full z-10 pointer-events-none'>
+        <Sphere/>
+    </div>
+</section>
 
-                <div className="flex items-center flex-col pt-[180px] gap-[30px] relative z-20">
-                  <h1 className="text-white font-[600] text-[52px] text-center leading-tight">
-                      ТАНЫ ОРЧНЫ АЮУЛГҮЙ <br/> БАЙДЛЫН ЦОГЦ 
-                      <span className="text-[#78CDD7] font-[600] text-[52px] pl-[12px]">ШИЙДЭЛ.</span>
-                  </h1>
-                  <p 
-                    key={currentTextIndex} 
-                    className="text-white text-[16px] text-center max-w-[800px] leading-relaxed text-fade-transition"
-                  >
-                      {rotatingTexts[currentTextIndex]}
-                  </p>
-                  <LineEffect/>
-                </div>
-                
-                <div className='absolute bottom-0 left-0 w-full z-10 pointer-events-none'>
-                  <Sphere/>
-                </div>
-          </section>
-
-          {/* About section */}
-          <section id="about" className='min-h-screen relative py-[120px]'>
-              <div className='flex flex-col gap-[80px]'>
-                <div className='flex flex-col items-center gap-[24px]'>
-                  <h1 ref={aboutTitleRef} className="text-white text-[52px] font-[600] scroll-animate-title">
-                    ЯАГААД БИД ГЭЖ?
-                  </h1>
-                  <LineEffect/>
-                  <p ref={aboutDescRef} className='text-[16px] text-center text-white max-w-[850px] pt-[24px] scroll-animate'>
-                    Бид хурдан, мэргэжлийн камер суурилуулалт, кибер аюулгүй байдлын шийдэл, 24/7 тусламжийг ил тод үнээр, найдвартай туршлагатайгаар санал болгодог. Таны аюулгүй байдал — бидний нэгдүгээр зорилго.
-                  </p>
-                </div>
-                <div className='w-[1190px] mx-auto grid grid-cols-3 gap-x-[10px] gap-y-[10px]'>
-                    <AboutCard 
-                      icon={<Time/>}
-                      title="Хурдан, найдвартай суурилуулалт"
-                      description="Камер ба сүлжээний төхөөрөмжийг мэргэжлийн түвшинд суурилуулна."
-                    />
-                    <AboutCard 
-                      icon={<Hat/>}
-                      title="Кибер аюулгүй байдлын мэргэжилтнүүд"
-                      description="Манай баг сүлжээ болон мэдээллийн аюулгүй байдлын чиглэлээр мэргэшсэн."
-                    />
-                    <AboutCard 
-                      icon={<Headset/>}
-                      title="Бүх төрлийн үйлчилгээг нэг дор багтаасан"
-                      description="Суурилуулалт, засвар, зөвлөгөө — бүгдийг нэг газраас авах боломжтой."
-                    />
-                    <AboutCard 
-                      icon={<Tag/>}
-                      title="Ил тод, ойлгомжтой үнэ"
-                      description="Нууц төлбөргүй, яг хэрэгтэй зүйлээ шударга үнээр авна."
-                    />
-                    <AboutCard 
-                      icon={<Hand/>}
-                      title="24/7 тусламж ба дэмжлэг"
-                      description="Асуудал гарсан үед бид танд үргэлж нээлттэй — шуурхай холбоо барих боломжтой."
-                    />
-                    <AboutCard 
-                      icon={<Team/>}
-                      title="Туршлагатай, найдвартай баг"
-                      description="Олон жилийн туршлага, итгэл даасан гүйцэтгэлээр бид салбартаа танигдсан."
-                    />
-                </div>
-              </div>
-            </section>
+{/* About section */}
+<section id="about" className='min-h-screen relative py-[120px] max-md:py-[60px] px-[20px]'>
+    <div className='flex flex-col gap-[80px] max-md:gap-[40px]'>
+        <div className='flex flex-col items-center gap-[24px] max-md:gap-[16px]'>
+            <h1 ref={aboutTitleRef} className="text-white text-[52px] max-md:text-[32px] font-[600] scroll-animate-title text-center">
+                ЯАГААД БИД ГЭЖ?
+            </h1>
+            <div className="max-md:scale-75">
+                <LineEffect/>
+            </div>
+            <p ref={aboutDescRef} className='text-[16px] max-md:text-[13px] text-center text-white max-w-[850px] max-md:max-w-[100%] pt-[24px] max-md:pt-[16px] scroll-animate leading-relaxed'>
+                Бид хурдан, мэргэжлийн камер суурилуулалт, кибер аюулгүй байдлын шийдэл, 24/7 тусламжийг ил тод үнээр, найдвартай туршлагатайгаар санал болгодог. Таны аюулгүй байдал — бидний нэгдүгээр зорилго.
+            </p>
+        </div>
+<div className='max-w-[1190px] w-full mx-auto grid grid-cols-3 max-md:grid-cols-1 gap-x-[10px] gap-y-[10px]'>
+    <AboutCard
+        icon={<Time/>}
+        title="Хурдан, найдвартай суурилуулалт"
+        description="Камер ба сүлжээний төхөөрөмжийг мэргэжлийн түвшинд суурилуулна."
+    />
+    <AboutCard
+        icon={<Hat/>}
+        title="Кибер аюулгүй байдлын мэргэжилтнүүд"
+        description="Манай баг сүлжээ болон мэдээллийн аюулгүй байдлын чиглэлээр мэргэшсэн."
+    />
+    <AboutCard
+        icon={<Headset/>}
+        title="Бүх төрлийн үйлчилгээг нэг дор багтаасан"
+        description="Суурилуулалт, засвар, зөвлөгөө — бүгдийг нэг газраас авах боломжтой."
+    />
+    <AboutCard
+        icon={<Tag/>}
+        title="Ил тод, ойлгомжтой үнэ"
+        description="Нууц төлбөргүй, яг хэрэгтэй зүйлээ шударга үнээр авна."
+    />
+    <AboutCard
+        icon={<Hand/>}
+        title="24/7 тусламж ба дэмжлэг"
+        description="Асуудал гарсан үед бид танд үргэлж нээлттэй — шуурхай холбоо барих боломжтой."
+    />
+    <AboutCard
+        icon={<Team/>}
+        title="Туршлагатай, найдвартай баг"
+        description="Олон жилийн туршлага, итгэл даасан гүйцэтгэлээр бид салбартаа танигдсан."
+    />
+</div>
+    </div>
+</section>
 
           {/* Service section */}
             <section id="service" className='min-h-screen relative px-[322px] py-[140px] flex justify-center' style={{ background: 'linear-gradient(180deg, transparent 0%, rgba(120, 205, 215, 0.5) 50%, transparent 100%)' }}>
